@@ -101,6 +101,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset
 /* GALLERY */
 .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius);background:var(--paper-2);}
+.gallery img.portrait{object-position:50% 25%;}
 
 /* CONTACT */
 .contact{background:var(--green);color:#fff;text-align:center;}
