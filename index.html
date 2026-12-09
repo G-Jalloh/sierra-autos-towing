@@ -4,15 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sierra Autos Towing — 24/7 Towing &amp; Roadside Assistance in Dallas, TX</title>
-<meta name="description" content="Sierra Autos — 24/7 towing and roadside assistance in Dallas, Mesquite, Garland and nearby areas. Call 214-854-1734.">
+<meta name="description" content="24/7 towing and roadside assistance in Dallas, Mesquite and Garland, TX: emergency tows, jump-starts, lockouts, tire changes and accident recovery. TDLR-licensed. Call 214-854-1734.">
 <meta name="theme-color" content="#14181b">
 <link rel="canonical" href="https://sierraautostowing.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Sierra Autos Towing">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="Sierra Autos Towing — 24/7 Towing in Dallas, Mesquite &amp; Garland">
 <meta property="og:description" content="24/7 towing, jump-starts, lockouts, tire changes and accident recovery. Call 214-854-1734.">
 <meta property="og:url" content="https://sierraautostowing.com/">
 <meta property="og:image" content="https://sierraautostowing.com/assets/tow-2.jpeg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="810">
+<meta property="og:image:alt" content="Sierra Autos flatbed tow truck">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
@@ -20,17 +26,116 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "AutomotiveBusiness",
-  "name": "Sierra Autos Towing",
-  "telephone": ["+1-214-854-1734", "+1-972-948-7684"],
-  "email": "humu1563@gmail.com",
-  "openingHours": "Mo-Su 00:00-23:59",
-  "url": "https://sierraautostowing.com/",
-  "image": "https://sierraautostowing.com/assets/tow-2.jpeg",
-  "areaServed": ["Dallas, TX", "Mesquite, TX", "Garland, TX"],
-  "identifier": [
-    {"@type": "PropertyValue", "propertyID": "TDLR", "value": "006545781C"},
-    {"@type": "PropertyValue", "propertyID": "USDOT", "value": "3248546"}
+  "@graph": [
+    {
+      "@type": "AutomotiveBusiness",
+      "@id": "https://sierraautostowing.com/#business",
+      "name": "Sierra Autos Towing",
+      "alternateName": "Sierra Autos",
+      "description": "24/7 towing and roadside assistance in Dallas, Mesquite, Garland and nearby areas: emergency towing, jump-starts, lockouts, tire changes, accident recovery, and local and long-distance towing.",
+      "url": "https://sierraautostowing.com/",
+      "telephone": "+1-214-854-1734",
+      "email": "humu1563@gmail.com",
+      "image": [
+        "https://sierraautostowing.com/assets/tow-2.jpeg",
+        "https://sierraautostowing.com/assets/tow-1.jpeg",
+        "https://sierraautostowing.com/assets/tow-3.jpeg"
+      ],
+      "logo": "https://sierraautostowing.com/favicon.svg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dallas",
+        "addressRegion": "TX",
+        "addressCountry": "US"
+      },
+      "contactPoint": [
+        {"@type": "ContactPoint", "telephone": "+1-214-854-1734", "contactType": "dispatch", "areaServed": "US-TX", "availableLanguage": "en", "hoursAvailable": {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "00:00", "closes": "23:59"}},
+        {"@type": "ContactPoint", "telephone": "+1-972-948-7684", "contactType": "dispatch", "areaServed": "US-TX", "availableLanguage": "en"}
+      ],
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      },
+      "areaServed": [
+        {"@type": "City", "name": "Dallas", "containedInPlace": {"@type": "State", "name": "Texas"}},
+        {"@type": "City", "name": "Mesquite", "containedInPlace": {"@type": "State", "name": "Texas"}},
+        {"@type": "City", "name": "Garland", "containedInPlace": {"@type": "State", "name": "Texas"}}
+      ],
+      "identifier": [
+        {"@type": "PropertyValue", "propertyID": "TDLR", "value": "006545781C"},
+        {"@type": "PropertyValue", "propertyID": "USDOT", "value": "3248546"}
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Towing and roadside services",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "24/7 emergency towing"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Roadside assistance"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Jump-starts"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Lockout service"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Tire changes"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Accident recovery"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Local and long-distance towing"}}
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://sierraautostowing.com/#website",
+      "url": "https://sierraautostowing.com/",
+      "name": "Sierra Autos Towing",
+      "publisher": {"@id": "https://sierraautostowing.com/#business"}
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Are you really open 24 hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Sierra Autos Towing answers calls and dispatches trucks 24 hours a day, 7 days a week, including nights, weekends and holidays. Call 214-854-1734 or 972-948-7684."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What areas do you serve?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We are based in Dallas, Texas and serve Dallas, Mesquite, Garland and the surrounding areas. If you're not sure we cover your location, call and ask."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What services do you offer?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "24/7 emergency towing, roadside assistance, jump-starts, lockouts, tire changes, accident recovery, and local and long-distance towing."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you licensed and insured?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Sierra Autos Towing is licensed by the Texas Department of Licensing and Regulation (TDLR 006545781C), registered with the U.S. Department of Transportation (USDOT 3248546), and fully insured."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I request a tow?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Call 214-854-1734 (or 972-948-7684). Tell us where you are, what vehicle you have and what happened, and we'll dispatch a truck right away."
+      }
+    }
   ]
 }
 </script>
@@ -55,6 +160,7 @@
       <a href="#services">Services</a>
       <a href="#about">About</a>
       <a href="#gallery">Trucks</a>
+      <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
     </nav>
     <a href="tel:2148541734" class="topbar-call">214-854-1734</a>
@@ -68,7 +174,7 @@
     <div class="wrap hero-inner">
       <div class="hero-copy">
         <p class="status">Open 24 hours · 7 days a week</p>
-        <h1>Need a tow?<br>We're ready 24/7.</h1>
+        <h1>Need a tow in Dallas?<br>We're ready 24/7.</h1>
         <p class="lede">Towing and roadside assistance across Dallas, Mesquite, Garland and nearby areas — day or night, rain or shine.</p>
         <div class="actions">
           <a href="tel:2148541734" class="btn btn-primary">Call 214-854-1734</a>
@@ -76,7 +182,7 @@
         </div>
       </div>
       <figure class="hero-photo">
-        <img src="assets/tow-1.jpeg" width="548" height="450"
+        <img src="assets/tow-1.jpeg" width="548" height="450" fetchpriority="high"
              alt="White Sierra Autos &amp; Towing flatbed truck with an amber light bar, parked on a residential street">
       </figure>
     </div>
@@ -85,7 +191,7 @@
   <!-- SERVICES -->
   <section id="services" class="section">
     <div class="wrap">
-      <h2>Services</h2>
+      <h2>Towing &amp; roadside services</h2>
       <p class="section-intro">Professional drivers, fast response, every day of the year.</p>
       <ul class="services">
         <li><h3>24/7 emergency towing</h3><p>Round-the-clock dispatch, any hour of the day or night.</p></li>
@@ -127,6 +233,21 @@
         <img src="assets/tow-2.jpeg" width="1080" height="810" loading="lazy" alt="Sierra Autos flatbed tow truck from the rear corner, showing the steel deck, USDOT and TDLR numbers, and 214-854-1734 on the cab window">
         <img src="assets/tow-3.jpeg" width="1080" height="810" loading="lazy" alt="Rear of the tow truck cab with 214-854-1734 on the window and a winch and chains on the bed">
       </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-alt">
+    <div class="wrap">
+      <h2>Towing questions, answered</h2>
+      <p class="section-intro">Quick answers for drivers in Dallas, Mesquite and Garland.</p>
+      <dl class="reasons faq">
+        <div><dt>Are you really open 24 hours?</dt><dd>Yes. Sierra Autos Towing answers calls and dispatches trucks 24 hours a day, 7 days a week, including nights, weekends and holidays. Call 214-854-1734 or 972-948-7684.</dd></div>
+        <div><dt>What areas do you serve?</dt><dd>We are based in Dallas, Texas and serve Dallas, Mesquite, Garland and the surrounding areas. If you're not sure we cover your location, call and ask.</dd></div>
+        <div><dt>What services do you offer?</dt><dd>24/7 emergency towing, roadside assistance, jump-starts, lockouts, tire changes, accident recovery, and local and long-distance towing.</dd></div>
+        <div><dt>Are you licensed and insured?</dt><dd>Yes. Sierra Autos Towing is licensed by the Texas Department of Licensing and Regulation (TDLR 006545781C), registered with the U.S. Department of Transportation (USDOT 3248546), and fully insured.</dd></div>
+        <div><dt>How do I request a tow?</dt><dd>Call 214-854-1734 (or 972-948-7684). Tell us where you are, what vehicle you have and what happened, and we'll dispatch a truck right away.</dd></div>
+      </dl>
     </div>
   </section>
 

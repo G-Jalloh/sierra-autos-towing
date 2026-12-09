@@ -148,3 +148,7 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset
 @media (prefers-reduced-motion:no-preference){
   html{scroll-behavior:smooth;}
 }
+
+/* FAQ */
+.faq{max-width:760px;}
+.faq dt{font-size:1.1rem;}
