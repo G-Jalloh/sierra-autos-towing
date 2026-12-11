@@ -60,6 +60,8 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset
   font-size:.95rem;color:#d9dde0;
 }
 .lede{font-size:1.25rem;color:#d9dde0;max-width:34ch;margin-bottom:28px;}
+.trust{margin:18px 0 0;font-size:.95rem;color:#d9dde0;}
+.trust::before{content:"\2713\00a0";color:#4fc672;font-weight:700;}
 .hero-photo{margin:0;}
 .hero-photo img{border-radius:var(--radius);width:100%;}
 
@@ -76,6 +78,11 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset
 .btn-secondary:hover{background:rgba(127,127,127,.15);}
 
 /* SECTIONS */
+.steps{list-style:none;margin:0;padding:0;counter-reset:step;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;}
+.steps li{counter-increment:step;padding-top:16px;border-top:3px solid var(--green);}
+.steps li::before{content:counter(step);display:block;font-family:var(--font-head);font-size:2rem;font-weight:700;color:var(--green);line-height:1;margin-bottom:8px;}
+.steps p{color:var(--ink-2);margin:0;}
 .section,.hero{scroll-margin-top:60px;}
 .section{padding:80px 0;}
 .section-alt{background:var(--paper-2);}
@@ -152,3 +159,4 @@ a:focus-visible,.btn:focus-visible{outline:3px solid var(--amber);outline-offset
 /* FAQ */
 .faq{max-width:760px;}
 .faq dt{font-size:1.1rem;}
+.steps h3 a{color:inherit;}
